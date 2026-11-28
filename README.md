@@ -1,5 +1,7 @@
 # Incucyte Fiji Tools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24627089.svg)](https://doi.org/10.5281/zenodo.24627089)
+
 This repository contains [Fiji (ImageJ)](https://fiji.sc) Groovy scripts designed to streamline the processing of image data exported from **Incucyte live-cell imaging microscopes**.
 
 ---
