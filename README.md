@@ -87,3 +87,13 @@ In the **Incucyte Experiment Viewer**:
 
 The `generate_stacks.groovy` script should be run using the `Raw` folder as input.  
 All generated image stacks will be saved inside a new generated `Stacks` folder.
+
+---
+
+## Citation
+
+If you use these scripts, please cite the archived release on Zenodo: use **"Cite this repository"** on GitHub (it reads `CITATION.cff`) or the DOI of the release you used.
+
+## License
+
+Released under the [MIT License](LICENSE).

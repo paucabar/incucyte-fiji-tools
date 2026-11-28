@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Incucyte Fiji Tools"
+abstract: >-
+  Fiji (ImageJ) Groovy scripts that assemble images exported from Incucyte
+  live-cell imaging systems into multidimensional time-lapse stacks (one per
+  vessel, well and field, with the imaging interval stored in the metadata)
+  and optionally correct XY drift.
+authors:
+  - family-names: Carrillo-Barberà
+    given-names: Pau
+    orcid: "https://orcid.org/0000-0002-6214-6238"
+repository-code: "https://github.com/paucabar/incucyte-fiji-tools"
+license: MIT
+version: 1.0.0
+keywords:
+  - Fiji
+  - ImageJ
+  - Incucyte
+  - live-cell imaging
+  - time-lapse
+  - bioimage analysis
